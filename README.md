@@ -1,5 +1,5 @@
 <h1 align="center">Hello 👋, I'm Bharath</h1>
-<h3 align="center">A passionate Full Stack Developer | Engineering @ CRED | Ex-Hitachi, Myntra</h3>
+<h3 align="center">A passionate Full Stack Developer | Engineering @ CRED (Prefr) | Ex-Hitachi, Myntra</h3>
 
 - 🔭 I’m currently working on [LiGenChess - AI assistant built with interactions b/w Lichess API's & GenAI](https://github.com/bharathsans/LiGenChessServer)
 
